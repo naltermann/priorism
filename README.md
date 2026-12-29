@@ -136,10 +136,10 @@ Before ES is created and distributed, entities and items are evaluated against e
 
 The current design consists of the following scores:
 
-	- Cost Contribution Score
-	- Cost Efficiency Score
-	- Responsibility Score
-	- Preference or Alignment Score
+	- Cost Contribution Score (50-100%)
+	- Cost Efficiency Score (0-100%)
+	- Responsibility Score (50-100%)
+	- Preference or Alignment Score (0-100%)
 		○ A direct feedback channel for people to compare items against another and reward desirable and appreciated goods and services, rather than just those they depend on or consume for a lack of a better alternative.
 
 Scores are updated monthly by each ESSP. The average of those scores is then used as an entities or items performance score.
@@ -153,7 +153,7 @@ The total value created by an entity or item during the previous month is then m
 
 The Economic Score Service Provider (ESSP) Network Project aims to
 
-	- develop technological mechanisms, 
+	- develop economic mechanisms, 
 	- a prototype implementation of Priorism, 
 	- setup a test environment for evaluation and
 	- conclude with a publication of test results.
