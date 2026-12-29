@@ -56,11 +56,11 @@ ES is issued frequently and decays over time, while contribution accumulates and
 
 > Cost is a necessity, because there can be no value without it.
 
-Market participants agree to let ESSPs track the Cost of goods and services, transfer associated Cost along with delivered goods and services and are free to define a rate of decay for work items.
+Market participants allow ESSPs to track how much Cost entities create and hold. They agree to transfer items of Cost along with delivered goods and services and are free to define a rate of decay for those items.
 
 The Cost of work is measured in watt-hours and attention-hours, while the Cost of tangibles is additionally measured in metric tons.
 
-How much Cost is created and its decay rate are controlled by entities.
+How much Cost is created and its decay rate are negotiated between entities.
 
 Whenever Cost is transferred and held by any entity that neither caused nor contributed to its creation, its creator and contributors accumulate new value in their name every hour for as long as the Cost item exists. 
 
